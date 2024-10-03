@@ -23,7 +23,7 @@ class MyHandler(BaseHTTPRequestHandler):
     content = f"""<html>
       <body>
         This is content served from my local server. 
-        <br> Visit my website: <a href="https://newzhives.com/what-is-127-0-0-149342/">New Zhives</a>
+       
       </body>
     </html>"""
     self.wfile.write(content.encode('utf-8'))
